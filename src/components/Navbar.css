@@ -1,0 +1,7 @@
+
+.main{
+    background-color: red;
+}
+.uzgar:hover{
+    transform: scale(1.03);
+}
